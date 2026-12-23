@@ -1,0 +1,6 @@
+{
+  "name": "พอใจ คาเฟ่ — สั่งอาหาร & ชำระเงิน",
+  "description": "ระบบสแกน QR สั่งอาหารประจำโต๊ะ เลือกเมนูตามหมวดหมู่ ส่งออเดอร์เข้าครัว และชำระเงินด้วยพร้อมเพย์ Thai QR Payment",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
